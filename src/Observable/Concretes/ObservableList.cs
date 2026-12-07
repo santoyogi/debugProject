@@ -160,7 +160,9 @@ namespace Skclusive.Mobx.Observable
 
         public TOut Pop()
         {
-            if (Length < 1)
+            // BUG 3: changing the boundaries
+            // OG: if (Length < 1)
+            if (Length <= 1)
             {
                 throw new InvalidOperationException("No Elements to pop");
             }
