@@ -22,7 +22,7 @@ def parse_coverage_xml(filepath):
 
 def run_ochiai(results_dir):
     pass_files = glob.glob(os.path.join(results_dir, "pass_*.xml"))
-    fail_files = glob.glo"""  """b(os.path.join(results_dir, "fail_*.xml"))
+    fail_files = glob.glob(os.path.join(results_dir, "fail_*.xml"))
     
     total_failed = len(fail_files)
     if total_failed == 0:
