@@ -1,0 +1,73 @@
+Test run for /home/student/debugProject/test/bin/Debug/net5.0/Skclusive.Mobx.Observable.Tests.dll (.NETCoreApp,Version=v5.0)
+VSTest version 18.0.2 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.4.3+1b45f5407b (64-bit .NET 10.0.12)
+[xUnit.net 00:00:00.36]   Discovering: Skclusive.Mobx.Observable.Tests
+[xUnit.net 00:00:00.40]   Discovered:  Skclusive.Mobx.Observable.Tests
+[xUnit.net 00:00:00.41]   Starting:    Skclusive.Mobx.Observable.Tests
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableObject.TestDelegate [6 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableValue.TestObserveDisposal [19 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableValue.TestBasic [1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableValue.TestIntValue [1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableValue.TestNullValue [< 1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestReadMe.TestContact [28 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestReadMe.TestReaction [5 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestReadMe.TestGreeting [1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestComputedValue.TestTransaction [7 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestComputedValue.TestBatch [2 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestComputedValue.TestComputed [< 1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestReadMe.TestCounter [8 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableMap.TestMapCrud [51 ms]
+[xUnit.net 00:00:00.58]       System.NullReferenceException : Object reference not set to an instance of an object.
+[xUnit.net 00:00:00.58]       Stack Trace:
+[xUnit.net 00:00:00.58]         /home/student/debugProject/src/Observable/Concretes/ObservableValue.cs(109,0): at Skclusive.Mobx.Observable.ObservableValue`2.SetNewValue(Object newValue)
+[xUnit.net 00:00:00.58]         /home/student/debugProject/src/Observable/Concretes/ObservableValue.cs(60,0): at Skclusive.Mobx.Observable.ObservableValue`2.Skclusive.Mobx.Observable.IValueWriter.set_Value(Object value)
+[xUnit.net 00:00:00.58]         /home/student/debugProject/src/Observable/Concretes/ObservableValue.cs(77,0): at Skclusive.Mobx.Observable.ObservableValue`2.Skclusive.Mobx.Observable.IValueWriter<TIn>.set_Value(TIn value)
+[xUnit.net 00:00:00.58]         /home/student/debugProject/test/Observable.Tests/TestComputedValue.cs(28,0): at Skclusive.Mobx.Observable.Tests.TestComputedValue.TestObservableAutoRun()
+[xUnit.net 00:00:00.58]            at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+[xUnit.net 00:00:00.58]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableMap.TestObserveValue [3 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestActionModificationPickup3 [8 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestAllowModificationInComputed [4 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableMap.TestObserver [8 ms]
+  Failed Skclusive.Mobx.Observable.Tests.TestComputedValue.TestObservableAutoRun [3 ms]
+  Error Message:
+   System.NullReferenceException : Object reference not set to an instance of an object.
+  Stack Trace:
+     at Skclusive.Mobx.Observable.ObservableValue`2.SetNewValue(Object newValue) in /home/student/debugProject/src/Observable/Concretes/ObservableValue.cs:line 109
+   at Skclusive.Mobx.Observable.ObservableValue`2.Skclusive.Mobx.Observable.IValueWriter.set_Value(Object value) in /home/student/debugProject/src/Observable/Concretes/ObservableValue.cs:line 60
+   at Skclusive.Mobx.Observable.ObservableValue`2.Skclusive.Mobx.Observable.IValueWriter<TIn>.set_Value(TIn value) in /home/student/debugProject/src/Observable/Concretes/ObservableValue.cs:line 77
+   at Skclusive.Mobx.Observable.Tests.TestComputedValue.TestObservableAutoRun() in /home/student/debugProject/test/Observable.Tests/TestComputedValue.cs:line 28
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestModificationInComputed [5 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestActionAutorunUnTracked [2 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestComputedValue.TestDynamic2 [3 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestComputedValue.TestComputedAutorun [< 1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestComputedValue.TestDynamic [< 1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestAutorunInAction [4 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestActionModificationPickup2 [< 1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestComputedValuesAndAction [< 1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestModificationErrorInComputed [< 1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestRunInAction [3 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestAutorunInActionDoesNotKeepComputedAlive [2 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestWrapInTransaction [< 1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestActionModificationPickup1 [< 1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestActionUnTracked [3 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableList.TestObserver [28 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableList.TestAutorun2 [4 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestComputedValue.TestReadme1 [26 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableList.TestAutorun1 [< 1 ms]
+[xUnit.net 00:00:00.67]   Finished:    Skclusive.Mobx.Observable.Tests
+  Passed Skclusive.Mobx.Observable.Tests.TestComputedValue.TestTransactionInspection [2 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableList.TestSetup [4 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableObject.TestTypeDefActAs [186 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableObject.TestOrder [1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableObject.TestTypeDefProxy [5 ms]
+
+Total tests: 41
+     Passed: 40
+     Failed: 1
+ Total time: 1.2575 Seconds

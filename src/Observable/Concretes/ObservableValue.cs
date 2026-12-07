@@ -132,7 +132,9 @@ namespace Skclusive.Mobx.Observable
             }
 
             newValue = null;
-            return false;
+            // BUG 2: changing boolean from false to true
+            // OG: return false;
+            return true;
         }
 
         public bool PrepareNewValue(TIn oldValue, TIn changeValue, out TIn newValue)

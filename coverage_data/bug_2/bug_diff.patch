@@ -1,0 +1,32 @@
+diff --git a/src/Observable/Concretes/ObservableProxy.cs b/src/Observable/Concretes/ObservableProxy.cs
+index fcd9a87..7c68da2 100644
+--- a/src/Observable/Concretes/ObservableProxy.cs
++++ b/src/Observable/Concretes/ObservableProxy.cs
+@@ -1,4 +1,4 @@
+-﻿using System;
++using System;
+ using System.Collections.Generic;
+ 
+ namespace Skclusive.Mobx.Observable
+@@ -89,4 +89,4 @@ namespace Skclusive.Mobx.Observable
+         {
+         }
+     }
+-}
++}
+\ No newline at end of file
+diff --git a/src/Observable/Concretes/ObservableValue.cs b/src/Observable/Concretes/ObservableValue.cs
+index 897658e..5f25bff 100644
+--- a/src/Observable/Concretes/ObservableValue.cs
++++ b/src/Observable/Concretes/ObservableValue.cs
+@@ -132,7 +132,9 @@ namespace Skclusive.Mobx.Observable
+             }
+ 
+             newValue = null;
+-            return false;
++            // BUG 2: changing boolean from false to true
++            // OG: return false;
++            return true;
+         }
+ 
+         public bool PrepareNewValue(TIn oldValue, TIn changeValue, out TIn newValue)
