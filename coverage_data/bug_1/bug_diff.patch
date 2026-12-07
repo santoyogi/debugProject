@@ -1,0 +1,16 @@
+diff --git a/src/Observable/Concretes/ObservableValue.cs b/src/Observable/Concretes/ObservableValue.cs
+index 897658e..eafba51 100644
+--- a/src/Observable/Concretes/ObservableValue.cs
++++ b/src/Observable/Concretes/ObservableValue.cs
+@@ -116,8 +116,9 @@ namespace Skclusive.Mobx.Observable
+             _Value = newValue;
+ 
+             ReportChanged();
+-
+-            if (this.HasListeners())
++            // BUG #1 added '!' to 'this.HasListeners'
++            // OG: if (this.HasListeners())
++            if (!this.HasListeners())
+             {
+                 this.NotifyListeners<IValueDidChange<TIn>>(new ValueDidChange<TIn>(newValue, (TIn)oldValue, this));
+             }

@@ -1,0 +1,82 @@
+Test run for /home/student/debugProject/test/bin/Debug/net5.0/Skclusive.Mobx.Observable.Tests.dll (.NETCoreApp,Version=v5.0)
+VSTest version 18.0.2 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.4.3+1b45f5407b (64-bit .NET 10.0.12)
+[xUnit.net 00:00:00.36]   Discovering: Skclusive.Mobx.Observable.Tests
+[xUnit.net 00:00:00.41]   Discovered:  Skclusive.Mobx.Observable.Tests
+[xUnit.net 00:00:00.41]   Starting:    Skclusive.Mobx.Observable.Tests
+  Passed Skclusive.Mobx.Observable.Tests.TestReadMe.TestContact [17 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestActionModificationPickup3 [18 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestComputedValue.TestTransaction [17 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestComputedValue.TestBatch [1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestComputedValue.TestComputed [< 1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestComputedValue.TestObservableAutoRun [2 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestAllowModificationInComputed [4 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestReadMe.TestReaction [4 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestModificationInComputed [2 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestReadMe.TestGreeting [< 1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestComputedValue.TestDynamic2 [3 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestReadMe.TestCounter [< 1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestComputedValue.TestComputedAutorun [1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestComputedValue.TestDynamic [< 1 ms]
+[xUnit.net 00:00:00.56]       Assert.Equal() Failure
+[xUnit.net 00:00:00.56]       Expected: 2
+[xUnit.net 00:00:00.56]       Actual:   0
+[xUnit.net 00:00:00.56]       Stack Trace:
+[xUnit.net 00:00:00.56]         /home/student/debugProject/test/Observable.Tests/TestObservableValue.cs(68,0): at Skclusive.Mobx.Observable.Tests.TestObservableValue.TestObserveDisposal()
+[xUnit.net 00:00:00.56]            at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+[xUnit.net 00:00:00.56]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+[xUnit.net 00:00:00.56]       The collection was expected to contain a single element, but it was empty.
+[xUnit.net 00:00:00.56]       Stack Trace:
+[xUnit.net 00:00:00.56]         /home/student/debugProject/test/Observable.Tests/TestObservableValue.cs(45,0): at Skclusive.Mobx.Observable.Tests.TestObservableValue.TestBasic()
+[xUnit.net 00:00:00.56]            at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+[xUnit.net 00:00:00.56]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Failed Skclusive.Mobx.Observable.Tests.TestObservableValue.TestObserveDisposal [16 ms]
+  Error Message:
+   Assert.Equal() Failure
+Expected: 2
+Actual:   0
+  Stack Trace:
+     at Skclusive.Mobx.Observable.Tests.TestObservableValue.TestObserveDisposal() in /home/student/debugProject/test/Observable.Tests/TestObservableValue.cs:line 68
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Failed Skclusive.Mobx.Observable.Tests.TestObservableValue.TestBasic [< 1 ms]
+  Error Message:
+   The collection was expected to contain a single element, but it was empty.
+  Stack Trace:
+     at Skclusive.Mobx.Observable.Tests.TestObservableValue.TestBasic() in /home/student/debugProject/test/Observable.Tests/TestObservableValue.cs:line 45
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableValue.TestIntValue [< 1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableValue.TestNullValue [< 1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestActionAutorunUnTracked [12 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestAutorunInAction [2 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestActionModificationPickup2 [< 1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestComputedValuesAndAction [< 1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestModificationErrorInComputed [< 1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestRunInAction [1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestAutorunInActionDoesNotKeepComputedAlive [3 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestWrapInTransaction [< 1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestComputedValue.TestReadme1 [19 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestActionModificationPickup1 [< 1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestComputedValue.TestTransactionInspection [< 1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableObject.TestDelegate [< 1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestAction.TestActionUnTracked [5 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableList.TestObserver [29 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableList.TestAutorun2 [3 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableList.TestAutorun1 [< 1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableMap.TestMapCrud [32 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableList.TestSetup [6 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableMap.TestObserveValue [3 ms]
+[xUnit.net 00:00:00.69]   Finished:    Skclusive.Mobx.Observable.Tests
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableMap.TestObserver [4 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableObject.TestTypeDefActAs [146 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableObject.TestOrder [1 ms]
+  Passed Skclusive.Mobx.Observable.Tests.TestObservableObject.TestTypeDefProxy [12 ms]
+
+Total tests: 41
+     Passed: 39
+     Failed: 2
+ Total time: 1.2622 Seconds
