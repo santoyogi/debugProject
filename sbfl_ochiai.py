@@ -62,4 +62,4 @@ def run_ochiai(results_dir):
 
 if __name__ == "__main__":
     # Example usage: folder containing pass_1.xml, fail_1.xml, etc.
-    run_ochiai("./coverage_data/bug_3")
+    run_ochiai("./coverage_data/bug_1")
