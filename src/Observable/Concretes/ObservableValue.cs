@@ -116,8 +116,9 @@ namespace Skclusive.Mobx.Observable
             _Value = newValue;
 
             ReportChanged();
-
-            if (this.HasListeners())
+            // BUG #1 added '!' to 'this.HasListeners'
+            // OG: if (this.HasListeners())
+            if (!this.HasListeners())
             {
                 this.NotifyListeners<IValueDidChange<TIn>>(new ValueDidChange<TIn>(newValue, (TIn)oldValue, this));
             }
